@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="1024" height="1024"><defs><radialGradient id="icBg" cx="128" cy="116" r="200" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#33447C"/><stop offset=".6" stop-color="#1A2340"/><stop offset="1" stop-color="#10162B"/></radialGradient>
+<linearGradient id="icCard" x1="-60" y1="-66" x2="60" y2="66" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#E4E8F2"/></linearGradient></defs><rect x="-100" y="-100" width="456" height="456" fill="url(#icBg)"/>
+<path d="M-50,-66 H50 A14,14 0 0 1 64,-52 V52 A14,14 0 0 1 50,66 H-50 A14,14 0 0 1 -64,52 V-52 A14,14 0 0 1 -50,-66Z" transform="translate(110 136) rotate(-18)" fill="#1A9A57"/>
+<path d="M-50,-66 H50 A14,14 0 0 1 64,-52 V52 A14,14 0 0 1 50,66 H-50 A14,14 0 0 1 -64,52 V-52 A14,14 0 0 1 -50,-66Z" transform="translate(120 132) rotate(-9)" fill="#7B3FB5"/>
+<path d="M-50,-66 H50 A14,14 0 0 1 64,-52 V52 A14,14 0 0 1 50,66 H-50 A14,14 0 0 1 -64,52 V-52 A14,14 0 0 1 -50,-66Z" transform="translate(132 128) rotate(0)" fill="#EE7F1A"/>
+<g transform="translate(140 126) rotate(8)">
+  <path d="M-50,-66 H50 A14,14 0 0 1 64,-52 V52 A14,14 0 0 1 50,66 H-50 A14,14 0 0 1 -64,52 V-52 A14,14 0 0 1 -50,-66Z" transform="translate(3 5)" fill="#000" fill-opacity=".22"/>
+  <path d="M-50,-66 H50 A14,14 0 0 1 64,-52 V52 A14,14 0 0 1 50,66 H-50 A14,14 0 0 1 -64,52 V-52 A14,14 0 0 1 -50,-66Z" fill="url(#icCard)"/>
+  <path d="M46,0 L46,64 L34,64 L34,42 L27,42 L16,64 L2,64 L14,40 C5,37 0,30 0,21 C0,8 9,0 24,0 Z M34,11 L25,11 C17,11 12,15 12,21 C12,27 17,31 25,31 L34,31 Z" transform="translate(-28 -26) scale(1.2)" fill="#1A2340" fill-rule="evenodd"/>
+  <path d="M4,-34 L20,-54 L31,-54 L12,-34Z" fill="#E03A3E"/>
+</g></svg>
