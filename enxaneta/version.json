@@ -1,5 +1,5 @@
 {
-  "latest_code": 29,
-  "latest_name": "1.0.26",
-  "notes_ca": "- Benvinguda nova: tria la camisa, l'escut i el nom de la colla en tres passos i celebra-ho a la plaça."
+  "latest_code": 31,
+  "latest_name": "1.0.28",
+  "notes_ca": "- Fora anuncis: el joc ja no en mostra cap.\n- El formulari de suggeriments ja no demana el correu.\n- La ratxa del repte del dia se salva amb monedes."
 }
